@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "current_step": "Pipeline tamamlandı",
+  "progress": 100,
+  "is_running": false,
+  "start_time": "2026-07-15T03:36:50.326534",
+  "end_time": "2026-07-15T04:01:51.165292",
+  "plan": [
+    "archaeology",
+    "analyst",
+    "documentation",
+    "developer"
+  ],
+  "results": {
+    "files_analyzed": 10,
+    "rules_found": 30,
+    "files_generated": 7,
+    "documents_created": 3
+  }
+}
